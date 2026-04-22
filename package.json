@@ -1,0 +1,68 @@
+{
+  "name": "telegram-antispam-bot",
+  "version": "1.0.0",
+  "description": "Privacy-first AI-powered anti-spam bot for Telegram with NSFW detection and bio link checking",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts",
+    "db:migrate": "node scripts/migrate.js",
+    "db:seed": "node scripts/seed.js",
+    "lint": "eslint src --ext .ts",
+    "test": "jest",
+    "docker:build": "docker-compose build",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "anti-spam",
+    "nsfw-detection",
+    "ai",
+    "moderation"
+  ],
+  "author": "Your Name",
+  "license": "AGPL-3.0",
+  "dependencies": {
+    "telegraf": "^4.16.3",
+    "dotenv": "^16.4.5",
+    "pg": "^8.11.3",
+    "pg-connection-string": "^2.6.4",
+    "ioredis": "^5.3.2",
+    "bullmq": "^5.4.2",
+    "@tensorflow/tfjs-node": "^4.17.0",
+    "nsfwjs": "^4.1.0",
+    "axios": "^1.6.7",
+    "canvas": "^2.11.2",
+    "sharp": "^0.33.2",
+    "crypto-js": "^4.2.0",
+    "date-fns": "^3.3.1",
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "compression": "^1.7.4",
+    "winston": "^3.11.0",
+    "winston-daily-rotate-file": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.19",
+    "@types/express": "^4.17.21",
+    "@types/cors": "^2.8.17",
+    "@types/compression": "^1.7.5",
+    "@types/crypto-js": "^4.2.2",
+    "typescript": "^5.3.3",
+    "tsx": "^4.7.1",
+    "@typescript-eslint/eslint-plugin": "^6.21.0",
+    "@typescript-eslint/parser": "^6.21.0",
+    "eslint": "^8.56.0",
+    "jest": "^29.7.0",
+    "@types/jest": "^29.5.12",
+    "ts-jest": "^29.1.2"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}
